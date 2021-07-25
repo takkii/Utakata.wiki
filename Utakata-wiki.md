@@ -1,3 +1,5 @@
+[NewtonSoft.JSON](https://www.nuget.org/packages/Newtonsoft.Json/)が必要。
+
 ### 地域ID一覧
 
 ```markdown
